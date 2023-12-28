@@ -1,0 +1,22 @@
+# macOS özel dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python ve Jupyter kalıntıları
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.anaconda/
+
+# Büyük veri setleri (GitHub'a gitmemeli)
+*.csv
+*.zip
+*.rar
+*.7z
+
+# Çıktı klasörleri (Opsiyonel)
+.venv/
+env/
+venv/
